@@ -1,0 +1,10 @@
+.venv/
+models/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+drivers/
+*.wav
+.DS_Store
+Thumbs.db
